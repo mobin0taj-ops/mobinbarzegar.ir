@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مبین برزگر | نسل آینده وب</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Vazirmatn:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="mobin-bar.css">
+</head>
+<body>
+    <canvas id="particles-canvas"></canvas>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="glitch-wrapper">
+                    <h1 class="hero-title glitch" data-text="مبین برزگر">مبین برزگر</h1>
+                </div>
+                <p class="hero-subtitle" id="typing-text"></p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn-primary glitch-btn">شروع همکاری</a>
+                    <a href="#skills" class="btn-secondary glitch-btn">مهارت‌ها</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="glass-nav">
+        <div class="container">
+            <ul>
+                <li><a href="#about" class="active">درباره من</a></li>
+                <li><a href="#skills">مهارت‌ها</a></li>
+                <li><a href="#contact">تماس</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="about" class="section">
+            <div class="container">
+                <div class="glass-card tilt-card">
+                    <h2 class="section-title">درباره من</h2>
+                    <p class="about-text">
+                        من <strong>مبین برزگر</strong> هستم. یک معمار دیجیتال که مرزهای وب را جابجا می‌کند. 
+                        من فقط کد نمی‌نویسم؛ من جادو می‌سازم.
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat-item tilt-card">
+                            <span class="number">95%</span>
+                            <span class="label">HTML5</span>
+                        </div>
+                        <div class="stat-item tilt-card">
+                            <span class="number">92%</span>
+                            <span class="label">CSS3</span>
+                        </div>
+                        <div class="stat-item tilt-card">
+                            <span class="number">58%</span>
+                            <span class="label">JavaScript</span>
+                        </div>
+                        <div class="stat-item tilt-card">
+                            <span class="number">8%</span>
+                            <span class="label">Python</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">مهارت‌های من</h2>
+                <p class="skills-desc">برای دیدن جزئیات، روی کارت‌ها کلیک کنید و موس را حرکت دهید.</p>
+                
+                <div class="skills-grid">
+                    <div class="flip-card tilt-card" onclick="this.classList.toggle('flipped')">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <i class="fab fa-html5"></i>
+                                <h3>HTML5</h3>
+                                <span>کلیک کنید</span>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>HTML5</h3>
+                                <p class="desc-text">
+                                    ساختار معنایی، دسترسی‌پذیری، و پایه‌های وب. من وب را برای همه و همه را برای وب می‌سازم.
+                                </p>
+                                <div class="tools">
+                                    <span>Semantic</span>
+                                    <span>SEO</span>
+                                    <span>A11y</span>
+                                </div>
+                                <div class="skill-percent">95%</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card tilt-card" onclick="this.classList.toggle('flipped')">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <i class="fab fa-css3-alt"></i>
+                                <h3>CSS3</h3>
+                                <span>کلیک کنید</span>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>CSS3</h3>
+                                <p class="desc-text">
+                                    هنر طراحی. انیمیشن‌های ۶۰ فریم بر ثانیه، گریدهای پیچیده و طراحی ریسپانسیو بی‌نظیر.
+                                </p>
+                                <div class="tools">
+                                    <span>Grid</span>
+                                    <span>Flex</span>
+                                    <span>3D</span>
+                                </div>
+                                <div class="skill-percent">92%</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card tilt-card" onclick="this.classList.toggle('flipped')">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <i class="fab fa-js"></i>
+                                <h3>JavaScript</h3>
+                                <span>کلیک کنید</span>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>JavaScript</h3>
+                                <p class="desc-text">
+                                    مغز متفکر سایت. تعامل، پویایی، و منطق. من وب را زنده می‌کنم.
+                                </p>
+                                <div class="tools">
+                                    <span>DOM</span>
+                                    <span>API</span>
+                                    <span>Logic</span>
+                                </div>
+                                <div class="skill-percent">58%</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card tilt-card" onclick="this.classList.toggle('flipped')">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <i class="fab fa-python"></i>
+                                <h3>Python</h3>
+                                <span>کلیک کنید</span>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Python</h3>
+                                <p class="desc-text">
+                                    قدرت هوش مصنوعی و اتوماسیون. در حال یادگیری برای پروژه‌های پیچیده.
+                                </p>
+                                <div class="tools">
+                                    <span>AI</span>
+                                    <span>Script</span>
+                                    <span>Data</span>
+                                </div>
+                                <div class="skill-percent">8%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-card tilt-card">
+                    <h2 class="section-title">پروژه بعدی شما</h2>
+                    <p>آماده‌اید تا دنیای وب را متحول کنید؟</p>
+                    <a href="https://t.me/dev_overflow" target="_blank" class="btn-telegram glitch-btn">
+    <i class="fab fa-telegram-plane"></i>
+    <span>پیام دهید</span>
+</a>
+
+                    <p class="note">https://t.me/dev_overflow</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>طراحی و توسعه توسط <strong>مبین برزگر</strong> | 1405</p>
+        </div>
+    </footer>
+
+    <script src="mobin-bar.js"></script>
+</body>
+</html>
